@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+/public/uploads/pets/*
+/public/uploads/products/*
+!/public/uploads/pets/.gitkeep
+!/public/uploads/products/.gitkeep
+.env
+.DS_Store
+Thumbs.db
+*.log
